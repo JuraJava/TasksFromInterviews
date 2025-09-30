@@ -44,7 +44,7 @@ import java.util.Scanner;
 
 import static java.lang.Math.ceil;
 
-public class Main {
+public class Main1 {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         int optionNumber = scanner.nextInt();
