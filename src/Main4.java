@@ -15,6 +15,7 @@ import java.util.Arrays;
 
  */
 
+
 public class Main4 {
 
     public static String compress(int[] array) {
