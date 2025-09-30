@@ -47,7 +47,6 @@ public class Main4 {
         return result.toString();
     }
 
-
     private static void appendRange(StringBuilder sb, int start, int end) {
         if (start == end) {
             sb.append(start);
