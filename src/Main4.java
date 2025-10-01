@@ -54,7 +54,6 @@ public class Main4 {
             sb.append(start).append("-").append(end);
         }
     }
-
     // для проверки
     public static void main(String[] args) {
         System.out.println(compress(new int[]{1,4,5,2,3,9,8,11,0})); // "0-5,8-9,11"
